@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum – Trikotranking</title>
+  <meta name="theme-color" content="#E10600">
+  <link rel="canonical" href="https://trikotranking.de/impressum.html">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap');
+    :root{
+      --ink:#000000; --bg:#F7F7F8; --panel:#ffffff; --panel2:#f5f5f7; --line:#E5E5E5;
+      --text:#1d1d1f; --muted:#86868B; --accent:#E10600; --accent-2:#B30500;
+      --shadow:0 8px 30px rgba(0,0,0,.06); --radius:16px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(180deg,#ffffff 0%,#fafafa 40%,#f4f4f4 100%);
+      color: var(--text);
+      font-family: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-2); }
+    header.site{position:relative;background:linear-gradient(180deg,#ffffff 0%,#f5f5f5 55%,#ececec 100%);border-bottom:1px solid var(--line)}
+    .sticky-top{position:sticky;top:0;z-index:60;background:linear-gradient(180deg,#ffffff 0%,#f5f5f5 55%,#ececec 100%)}
+    .headwrap{max-width:860px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 0}
+    .mast{font-weight:800;font-size:20px;color:#000;display:inline-flex;align-items:center;gap:11px}
+    .mast h1{font-size:20px;margin:0;font-family:"Bricolage Grotesque","Archivo",sans-serif;font-weight:700;letter-spacing:-.3px;line-height:1}
+    .mast .brand-accent{color:var(--accent)}
+    .mast .season{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:11px;letter-spacing:.3px;color:var(--muted);margin-left:2px}
+    .logo-mark{width:32px;height:32px;border-radius:9px;flex:none;overflow:hidden;background:#f0f0f2;border:1px solid var(--line)}
+    .logo-mark.has-logo{border-color:transparent;background:transparent}
+    .logo-mark img{width:100%;height:100%;object-fit:cover;display:block}
+    .nav a.link{color:var(--muted);font-weight:700;font-size:14px}
+    .nav a.link:hover{color:var(--accent)}
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 20px; }
+    h1.pagetitle { font-size: 28px; margin-bottom: 24px; font-family:"Bricolage Grotesque","Archivo",sans-serif; font-weight:800; letter-spacing:-.3px; color:#000 }
+    h2 { font-size: 18px; margin: 28px 0 8px; color: #000000; font-weight:700 }
+    p { margin-bottom: 10px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .placeholder { color: #ffcf4a; }
+    .back { display: inline-block; margin-top: 32px; font-size: 14px; font-weight:700 }
+    footer.site{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+    footer.site a{color:var(--muted)}
+    footer.site a:hover{color:var(--accent)}
+  </style>
+<style>
+/* ===== Dark Mode (Hell/Dunkel-Umschalter) ===== */
+.theme-toggle{background:transparent;border:1px solid var(--line);border-radius:10px;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text,#1d1d1f);flex:none;padding:0;transition:border-color .15s,color .15s}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.theme-toggle svg{width:19px;height:19px;display:block}
+.theme-toggle .icon-sun{display:none}
+.theme-toggle .icon-moon{display:block}
+html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+
+html[data-theme="dark"]{
+  --ink:#2c2f37; --ink-soft:#e5e5ea; --ink-text:#e8e9ec;
+  --bg:#0f1116; --panel:#191c22; --panel2:#23272f; --line:#333844;
+  --text:#e6e7ea; --muted:#9aa0ad; --accent:#ff453a; --accent-2:#ff6a5f; --accent-soft:rgba(255,69,58,.14);
+  --btn:#2c2f37; --btn-hover:#3a3e48;
+  --gold:#ff453a; --good:#3ddc84; --bad:#ff5a52;
+  --shadow:0 8px 30px rgba(0,0,0,.55); --shadow-lg:0 14px 40px rgba(0,0,0,.7);
+}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#14161c 0%,#0f1116 45%,#0c0d12 100%)}
+html[data-theme="dark"] header,
+html[data-theme="dark"] header.site,
+html[data-theme="dark"] .sticky-top{background:linear-gradient(180deg,#181b21 0%,#131519 55%,#0f1116 100%);border-color:var(--line)}
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] .hero-title,
+html[data-theme="dark"] .tile,
+html[data-theme="dark"] .mast,
+html[data-theme="dark"] .mast h1,
+html[data-theme="dark"] .teamcard-name{color:var(--text)}
+html[data-theme="dark"] .btn{color:var(--text)}
+html[data-theme="dark"] .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+html[data-theme="dark"] .mobile-nav a,
+html[data-theme="dark"] .hamburger-btn{color:var(--text)}
+html[data-theme="dark"] .infobox,
+html[data-theme="dark"] .home-frame,
+html[data-theme="dark"] .aff{border-color:var(--line)}
+html[data-theme="dark"] .ritem:hover,
+html[data-theme="dark"] .duelcard:hover{border-color:var(--muted)}
+html[data-theme="dark"] .gap.big:hover,
+html[data-theme="dark"] .blindslot.empty:hover,
+html[data-theme="dark"] .insslot:active{background:var(--panel2)}
+html[data-theme="dark"] .rhandle,
+html[data-theme="dark"] .ritem .rhandle,
+html[data-theme="dark"] .card .handle{color:var(--muted)}
+html[data-theme="dark"] .scopebox .sg-opt{border-color:var(--line)}
+html[data-theme="dark"] .gate{background:radial-gradient(1000px 500px at 50% -100px,#1a1e2b,#0f1116)}
+html[data-theme="dark"] .gatebox input{background:var(--panel2);color:var(--text)}
+</style>
+<script>
+(function(){var r=document.documentElement;function a(t){t==='dark'?r.setAttribute('data-theme','dark'):r.removeAttribute('data-theme');}var s=null;try{s=localStorage.getItem('theme');}catch(e){}var mq=window.matchMedia('(prefers-color-scheme: dark)');a(s?s:(mq.matches?'dark':'light'));try{mq.addEventListener('change',function(e){try{if(!localStorage.getItem('theme'))a(e.matches?'dark':'light');}catch(_){}});}catch(e){}document.addEventListener('DOMContentLoaded',function(){var b=document.querySelectorAll('.theme-toggle');for(var i=0;i<b.length;i++){b[i].addEventListener('click',function(){var d=r.getAttribute('data-theme')==='dark';var n=d?'light':'dark';a(n);try{localStorage.setItem('theme',n);}catch(e){}});}});})();
+</script>
+
+</head>
+<body>
+  <div class="sticky-top"><header class="site"><div class="headwrap"><nav class="nav"><a class="mast" href="/"><span class="logo-mark" id="logoMark" aria-hidden="true"></span><h1>Trikot<span class="brand-accent">Ranking</span></h1><span class="season">26/27</span></a><a class="link" href="liga-trikots-ranking.html">Ranking-Guide</a><a class="link" href="1-liga-trikots-2026-27.html">1. Liga</a><a class="link" href="2-liga-trikots-2026-27.html">2. Liga</a><a class="link" href="/" style="margin-left:auto;color:var(--accent);font-weight:800">Zur App →</a><button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Modus wechseln" title="Hell / Dunkel"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></nav></div></header></div>
+  <main>
+    <h1 class="pagetitle">Impressum</h1>
+
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>
+      Kilian Chammah<br>
+      Weseler Straße 32<br>
+      48151 Münster<br>
+      Deutschland
+    </p>
+
+    <h2>Kontakt</h2>
+    <p>
+      E-Mail: <a href="mailto:info@trikotranking.de">info@trikotranking.de</a>
+    </p>
+
+    <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+    <p>
+      Kilian Chammah<br>
+      Weseler Straße 32, 48151 Münster
+    </p>
+
+    <h2>Hinweis zu Affiliate-Links</h2>
+    <p class="muted">
+      Diese Website enthält Affiliate-Links (u. a. zum Amazon-Partnerprogramm). Klickt ein Besucher
+      auf einen solchen Link und tätigt einen Kauf, erhalten wir ggf. eine Provision. Für den Besucher
+      entstehen dadurch keine Mehrkosten. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+    </p>
+
+    <h2>Haftung für Inhalte</h2>
+    <p class="muted">
+      Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den
+      allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht
+      verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen
+      zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+    </p>
+
+    <h2>Haftung für Links</h2>
+    <p class="muted">
+      Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
+      Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der
+      verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
+    </p>
+
+    <a class="back" href="/">&larr; Zurück zum Ranking</a>
+  </main>
+  <footer class="site"><div class="headwrap"><p><strong>Trikotranking.de</strong> – Bewerte, vergleiche und ranke die Trikots der 1. und 2. Liga.</p><p><a href="/">Zur App</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></div></footer>
+<script>(function(){var U="https://bwacfjjzjtrllhffybpo.supabase.co/rest/v1/photos?select=url&id=eq.__LOGO__";var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ3YWNmamp6anRybGxoZmZ5YnBvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM2MDc0NjgsImV4cCI6MjA5OTE4MzQ2OH0.bHwEjErSzxkLFVxKGi9Vjub-OL5eWm2jVm3LcJPs_xw";fetch(U,{headers:{apikey:K,Authorization:"Bearer "+K}}).then(function(r){return r.ok?r.json():[];}).then(function(rows){var url=rows&&rows[0]&&rows[0].url;var el=document.getElementById("logoMark");if(url&&el){el.innerHTML='<img src="'+url+'" alt="Trikotranking Logo">';el.classList.add("has-logo");}}).catch(function(){});})();</script>
+</body>
+</html>
